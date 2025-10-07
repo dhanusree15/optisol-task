@@ -1,0 +1,6 @@
+streamlit
+openai
+python-dotenv
+mail-parser
+pandas
+python-dateutil
